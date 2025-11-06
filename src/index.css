@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    @apply bg-black text-white font-sans antialiased;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-neon-blue to-neon-purple text-white px-4 py-2 rounded-lg 
+           hover:from-neon-purple hover:to-neon-pink transition-all duration-300 
+           shadow-lg shadow-neon-blue/50 hover:shadow-neon-purple/50;
+  }
+  
+  .btn-secondary {
+    @apply bg-gray-800 text-white px-4 py-2 rounded-lg 
+           hover:bg-gray-700 transition-all duration-300 border border-gray-600;
+  }
+  
+  .card {
+    @apply bg-gray-900/80 backdrop-blur-sm rounded-lg border border-gray-700 
+           p-4 hover:border-neon-blue/50 transition-all duration-300;
+  }
+  
+  .input-search {
+    @apply bg-gray-900 border border-gray-700 rounded-lg px-4 py-2 text-white 
+           placeholder-gray-500 focus:outline-none focus:border-neon-blue 
+           focus:ring-2 focus:ring-neon-blue/50 transition-all;
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-900;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-neon-blue/50 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-neon-blue;
+}
+
+/* Slider styling */
+input[type="range"].slider {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+input[type="range"].slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #00f3ff;
+  cursor: pointer;
+  border: 2px solid white;
+  box-shadow: 0 0 8px rgba(0, 243, 255, 0.5);
+}
+
+input[type="range"].slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #00f3ff;
+  cursor: pointer;
+  border: 2px solid white;
+  box-shadow: 0 0 8px rgba(0, 243, 255, 0.5);
+}
+
